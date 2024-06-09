@@ -1,6 +1,6 @@
 * [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceHome.png" width="12%"  > Home <img/>](Home )
 
-* [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceAplicacion.png" width="12%"  > Aplicacion <img/>](EnlaceAplicacion )
+* [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceAplicacion.png" width="12%"  > Aplicacion <img/>](https://github.com/DiazLuisAlejandro/DBProyecto/wiki/La-App-de-PokémonDb)
   
   * [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/configuracion.jpg" width="12%"  > Aplicacion <img/>](Configuracion Aplicacion )
   * [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test.jpg" width="12%"  > Test<img/>(Test)]
