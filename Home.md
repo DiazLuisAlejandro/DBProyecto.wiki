@@ -2,29 +2,27 @@
 
 El objetivo de crear esta app es poder hacer consultas de la base de datos PokemonDb que extraer información sobre pokemon en específico, información sobre los distintos itemsP del juego y datos de los Trainers .
 
-![POKEDEX](Imagenes/ImagenPrinicpal.png)
-
-
+ ![POKEDEX](https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/ImagenPrinicpal.png)
 
 ***
 
-### Esta app tiene dos partes
+## Esta app tiene dos partes
 
-[<img src="Imagenes/EnlaceAplicacion.png" width="12%"  > App PokemonDb <img/>](https://github.com/)
+[<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceAplicacion.png" width="12%"  > App PokemonDb <img/>](https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceAplicacion.png)
 
 En esta partese verá como esta contruida la app .
 
-[<img src="Imagenes/EnlaceBaseDeDatos.png" width="12%"  > Base de datos PokemonDb <img/>](https://github.com/)
+[<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceBaseDeDatos.png" width="12%"  > Base de datos PokemonDb <img/>](https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceBaseDeDatos.png)
 
 En esta parte se verá como esta construida la base de datos
 
 ## Aplicación PokemonDb
 
-#### [<img src="Imagenes/EnlaceEstructuraBd.png" width="12%"  >  <img/>](https://github.com//wiki/App)
+#### [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceProcedimientos.png" width="12%"  >  <img/>](https://github.com//wiki/App)
 
    La app esta diseñada para buscar , eliminar , insertar  y modificar  .
 
-#### [<img src="Imagenes/Test.jpg" width="12%"  > Test <img/>](https://github.com//wiki/Test)
+#### [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test.jpg" width="12%"  > Test <img/>](https://github.com//wiki/Test)
 
  Los Test de la app .
 
@@ -32,7 +30,7 @@ En esta parte se verá como esta construida la base de datos
 
 ## Base de datos PokemonDb
 
-#### [<img src="Imagenes/EnlaceEspecificaciones.png" width="12%"  > Hoja de especificaciones <img/>](https://github.com//wiki/Hoja-de-especificaciones)
+#### [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceEspecificaciones.png" width="12%"  > Hoja de especificaciones <img/>](https://github.com//wiki/Hoja-de-especificaciones)
 
    La hoja de especificaciones contiene las entidades que van a estar en la base de datos.
 
