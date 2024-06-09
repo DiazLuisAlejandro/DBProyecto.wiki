@@ -6,6 +6,6 @@ El objetivo de crear la base de datos es poder extraer información con resultad
 <table>
     <tr>
         <td>
-            <a href="https://github.com//wiki/Hoja-de-especificaciones"> <img width="90%" src="https://github.com//Imagenes/Wiki/EnlaceEspecificaciones.png" ><img/></a>
+            <a href="https://github.com//wiki/Hoja-de-especificaciones"> <img width="90%" src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceEspecificaciones.png" ><img/></a>
         </td>
 </table>
