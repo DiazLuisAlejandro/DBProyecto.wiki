@@ -8,7 +8,7 @@ El objetivo de crear esta app es poder hacer consultas de la base de datos Pokem
 
 ## Esta app tiene dos partes
 
-[<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceAplicacion.png" width="12%"  > App PokemonDb <img/>](https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceAplicacion.png)
+[<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceAplicacion.png" width="12%"  > App PokemonDb <img/>](https://github.com/DiazLuisAlejandro/DBProyecto/wiki/La-App-de-PokémonDb)
 
 En esta partese verá como esta contruida la app .
 
