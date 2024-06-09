@@ -5,5 +5,5 @@
   * [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/configuracion.jpg" width="12%"  > Aplicacion <img/>](Configuracion Aplicacion )
   * [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test.jpg" width="12%"  > Test<img/>(Test)]
 
-* [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceBaseDeDatos.png" width="12%">Base de datos PokemonDb<img/>](PokemonDb-base-de-datos)
+* [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceBaseDeDatos.png" width="12%">Base de datos PokemonDb<img/>](https://github.com/DiazLuisAlejandro/DBProyecto/wiki/Base-de-datos-PokemonDb)
   * [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceEspecificaciones.png" width="10%">Hoja de especificaciones<img/>](https://github.com/DiazLuisAlejandro/DBProyecto/wiki/Hoja-de-especificaciones)
