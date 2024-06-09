@@ -30,7 +30,7 @@ En esta parte se verá como esta construida la base de datos
 
 ## Base de datos PokemonDb
 
-#### [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceEspecificaciones.png" width="12%"  > Hoja de especificaciones <img/>](https://github.com//wiki/Hoja-de-especificaciones)
+#### [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceEspecificaciones.png" width="12%"  > Hoja de especificaciones <img/>](https://github.com/DiazLuisAlejandro/DBProyecto/wiki/Hoja-de-especificaciones)
 
    La hoja de especificaciones contiene las entidades que van a estar en la base de datos.
 
