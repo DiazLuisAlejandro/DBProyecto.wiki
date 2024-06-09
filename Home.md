@@ -18,11 +18,11 @@ En esta parte se verá como esta construida la base de datos
 
 ## Aplicación PokemonDb
 
-#### [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceProcedimientos.png" width="12%"  >  <img/>](https://github.com//wiki/App)
+#### [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceProcedimientos.png" width="12%"  >  <img/>](https://github.com/DiazLuisAlejandro/DBProyecto/wiki/La-App-de-PokémonDb)
 
    La app esta diseñada para buscar , eliminar , insertar  y modificar  .
 
-#### [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test.jpg" width="12%"  > Test <img/>](https://github.com//wiki/Test)
+#### [<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test.jpg" width="12%"  >  <img/>](https://github.com//wiki/Test)
 
  Los Test de la app .
 
