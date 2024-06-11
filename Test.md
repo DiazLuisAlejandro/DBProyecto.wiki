@@ -1,9 +1,6 @@
 # **Test**
 
 
-## **Mappers**
-
-Estos test estan diseñados para probar la funcionalidad de  mapeador del las clases correpodiente 
 
 * IMapperObjectPTest
 
