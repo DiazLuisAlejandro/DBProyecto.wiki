@@ -7,7 +7,7 @@ Estos test estan diseñados para probar la funcionalidad de  mapeador del las cl
 
 * IMapperObjectPTest
 
-<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/IMapperObjectPTest.png" width="10%"  >  <img/>
+<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/IMapperObjectPTest.png" width="30%"  >  <img/>
   
 * IMapperPokemonTest
 
