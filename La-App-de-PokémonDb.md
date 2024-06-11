@@ -58,7 +58,7 @@ Se encarga de configurar y proporcionar una conexión a la base de datos utiliza
 
 **PokemonAplication:**
 
-Es el pnto de enrada de la aplicacion 
+Es el punto de entrada de la aplicación 
 
 **ServletInitializer:**
 
