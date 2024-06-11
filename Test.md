@@ -23,8 +23,5 @@
 
 ## **UtilitiesTest**
 
-* Failures
-
-proporciona una forma centralizada de manejar mensajes de error genéricos en el proyecto 
 
 <img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/Failures.png" width="40%"  > <img/>
