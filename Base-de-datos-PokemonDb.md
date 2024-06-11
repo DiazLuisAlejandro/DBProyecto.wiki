@@ -2,5 +2,5 @@
 
 El objetivo de crear la base de datos es poder extraer información con resultados similares a los que te puede aportar una pokédex sobre un pokémon en específico, información sobre los distintos objetos del juego, los entrenadores . Esta base de datos abarca únicamente la sexta generación de pokémon , aunque se podría extender a las siguientes generaciones con ligeras modificaciones.
 
-<a href="https://github.com/DiazLuisAlejandro/DBProyecto/wiki/Hoja-de-especificaciones"> <img width="45%" src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceEspecificaciones.png" ><img/></a>
+<a href="https://github.com/DiazLuisAlejandro/DBProyecto/wiki/Hoja-de-especificaciones"> <img width="15%" src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/EnlaceEspecificaciones.png" ><img/></a>
    
