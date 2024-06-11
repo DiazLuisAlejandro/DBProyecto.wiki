@@ -7,11 +7,11 @@ Estos test estan diseñados para probar la funcionalidad de  mapeador del las cl
 
 * IMapperObjectPTest
 
-<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/IMapperObjectPTest.png" width="30%"  >  <img/>
+<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/IMapperObjectPTest.png" width="35%"  >  <img/>
   
 * IMapperPokemonTest
 
-<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/IMapperPokemonTest.png" width="30%"  >  <img/>
+<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/IMapperPokemonTest.png" width="35%"  >  <img/>
 
 * IMapperTrainerTest
 
@@ -19,7 +19,7 @@ Estos test estan diseñados para probar la funcionalidad de  mapeador del las cl
 
 * MapperHelp
 
-<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/MapperHelp1.png" width="30%">  <img/>
+<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/MapperHelp1.png" width="35%">  <img/>
 
 <img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/MapperHelp2.png" width="30%"> <img/>
 
@@ -30,4 +30,4 @@ Estos test estan diseñados para probar la funcionalidad de  mapeador del las cl
 
 proporciona una forma centralizada de manejar mensajes de error genéricos en el proyecto 
 
-<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/Failures.png" width="35%"  > <img/>
+<img src="https://github.com/DiazLuisAlejandro/DBProyecto/blob/main/Imagenes/Test/Failures.png" width="40%"  > <img/>
